@@ -1,0 +1,110 @@
+[
+    {
+        "timestamp": "2026-02-24T01:13:38.995850",
+        "user_id": 0,
+        "removed_samples": 1000,
+        "affected_shards": [
+            0
+        ],
+        "retraining_time_seconds": 2.1
+    },
+    {
+        "timestamp": "2026-02-24T22:17:49.181884",
+        "user_id": 0,
+        "removed_samples": 1000,
+        "affected_shards": [
+            0
+        ],
+        "retraining_time_seconds": 1.93
+    },
+    {
+        "timestamp": "2026-02-25T00:17:38.473499",
+        "user_id": 0,
+        "removed_samples": 1000,
+        "affected_shards": [
+            0
+        ],
+        "retraining_time_seconds": 2.06
+    },
+    {
+        "timestamp": "2026-02-25T00:18:01.735638",
+        "user_id": 1,
+        "removed_samples": 1000,
+        "affected_shards": [
+            1
+        ],
+        "retraining_time_seconds": 2.06
+    },
+    {
+        "timestamp": "2026-02-25T00:18:10.833789",
+        "user_id": 2,
+        "removed_samples": 1000,
+        "affected_shards": [
+            2
+        ],
+        "retraining_time_seconds": 2.02
+    },
+    {
+        "timestamp": "2026-02-25T00:22:26.765975",
+        "user_id": 3,
+        "removed_samples": 1000,
+        "affected_shards": [
+            3
+        ],
+        "retraining_time_seconds": 1.96
+    },
+    {
+        "timestamp": "2026-02-25T00:22:33.623761",
+        "user_id": 4,
+        "removed_samples": 1000,
+        "affected_shards": [
+            4
+        ],
+        "retraining_time_seconds": 1.93
+    },
+    {
+        "timestamp": "2026-02-25T00:22:40.136962",
+        "user_id": 5,
+        "removed_samples": 1000,
+        "affected_shards": [
+            0
+        ],
+        "retraining_time_seconds": 2.32
+    },
+    {
+        "timestamp": "2026-03-16T23:05:48.737252",
+        "user_id": 0,
+        "removed_samples": 1000,
+        "affected_shards": [
+            0
+        ],
+        "retraining_time_seconds": 3.53
+    },
+    {
+        "timestamp": "2026-03-16T23:07:02.391983",
+        "user_id": 3,
+        "removed_samples": 1000,
+        "affected_shards": [
+            3
+        ],
+        "retraining_time_seconds": 2.92
+    },
+    {
+        "timestamp": "2026-03-17T00:18:01.322719",
+        "user_id": 0,
+        "removed_samples": 1000,
+        "affected_shards": [
+            0
+        ],
+        "retraining_time_seconds": 2.77
+    },
+    {
+        "timestamp": "2026-03-17T01:33:12.719510",
+        "user_id": 0,
+        "removed_samples": 1000,
+        "affected_shards": [
+            0
+        ],
+        "retraining_time_seconds": 2.69
+    }
+]

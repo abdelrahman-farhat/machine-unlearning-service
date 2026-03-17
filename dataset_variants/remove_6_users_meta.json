@@ -1,0 +1,11 @@
+{
+    "excluded_users": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "remaining_samples": 54000
+}
